@@ -1,0 +1,73 @@
+{
+  "personal_info": {
+    "first_name": "Sidhant",
+    "last_name": "Suman",
+    "email": "sidsum53@gmail.com",
+    "phone": "+91-9939015230",
+    "location": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/sidsant-suman-037b8718b/",
+      "leetcode": "https://leetcode.com/u/sidsum53/"
+    }
+  },
+  "summary": "Backend Engineer specializing in Distributed Systems and Platform Engineering. Architected the core framework underpinning 250+ production services, driving reliability and scale across the enterprise. Designed fault-tolerant workflows using Temporal and Go, and delivered automation tooling that slashed service onboarding time by 85%.",
+  "professional_experience": [
+    {
+      "company": "HP Inc",
+      "title": "Cloud Engineer 1",
+      "start_date": "2023-07",
+      "end_date": "Present",
+      "location": "Bengaluru, India",
+      "responsibilities": [
+        "Architected a production-grade Temporal orchestration platform, integrating a high-performance Go-based core with Java services. Engineered a fault-tolerant microservices ecosystem handling mission-critical workflows with automatic retries and state recovery.",
+        "Owned the full infrastructure lifecycle for the orchestration layer, designing Docker containerization strategies and Kubernetes scaling policies to bridge diverse tech stacks via robust CI/CD pipelines.",
+        "Developed a Java Spring Boot starter library adopted by 250+ microservices across 20+ teams, reducing onboarding from 2 weeks to 3 days (85% faster). Included feature flagging, logging, observability, and OAuth, ensuring secure and consistent services.",
+        "Engineered a Natural Language Print Orchestrator using Spring AI and IPP (Internet Printing Protocol), enabling users to execute complex jobs via text prompts. Implemented LLM Function Calling to deterministically map unstructured intent to type-safe Java methods, bypassing traditional OS driver dependencies.",
+        "Developed a DevOps automation bot integrating Harbor, Trivy, SonarQube, Nexus, Splunk. Built a vulnerability auto-remediation pipeline reducing patching from 8h to less than 1h/service and delivering 1000+ fixes/quarter."
+      ]
+    },
+    {
+      "company": "HP Inc",
+      "title": "Research and Development Intern",
+      "start_date": "2023-02",
+      "end_date": "2023-07",
+      "location": "Bengaluru, India",
+      "responsibilities": [
+        "Enhanced reliability with proactive observability using Splunk APM, reducing incident response time by 50%.",
+        "Automated dashboards and alerts with Splunk APIs, reducing manual setup by 35% and improving operational visibility."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "SRM University",
+      "degree": "Bachelor of Computer Science",
+      "start_date": "2019",
+      "end_date": "2023",
+      "gpa": "9.46/10.0",
+      "relevant_coursework": "Data Structures & Algorithms, System Design, DBMS, Operating Systems, OOP"
+    }
+  ],
+  "skills": [
+    "Java", "Go (Golang)", "Python", "SQL", "Javascript", 
+    "Spring Boot", "Temporal", "LangChain", "Cookiecutter", "MCP (Model Context Protocol)", "Node.js",
+    "MongoDB", "MySQL", 
+    "AWS (EC2, S3, IAM, KMS, Secrets Manager, OpenSearch)", "Kubernetes", "Docker", "CI/CD", "Harbor", "SonarQube", "Nexus",
+    "Splunk APM", "Splunk", "DataDog",
+    "Git", "IntelliJ", "VS Code", "GitHub Copilot", "Postman", "RabbitMQ", "MCP Servers"
+  ],
+  "preferences": {
+    "target_roles": ["Software Engineer", "Backend Engineer", "Cloud Engineer", "SDE-2", "Java Full Stack"],
+    "work_authorization": "Yes",
+    "require_sponsorship": "No",
+    "current_salary": "Current CTC depends on the market, but base is typically around 18-20 LPA currently",
+    "expected_salary_instructions": "Extremely Important Rule: Before answering any salary question, determine the company you are applying to based on the webpage context or URL. If the company is FAANG or a Tier-1 tech giant (like Amazon, Microsoft, Google, Meta, Apple), you MUST state your Expected Base Salary as '35,00,000 INR' (or 35 LPA), and additionally note that 'Total CTC can include other components depending on company policies'. However, for all other non-Tier-1 companies, you MUST state the Expected Base Salary as '22,00,000 INR to 25,00,000 INR' (22-25 LPA). Ensure you follow this strictly.",
+    "notice_period": "30 Days",
+    "willing_to_relocate": "Yes",
+    "preferred_locations": ["Bengaluru", "Hyderabad", "Pune", "Remote"]
+  }
+}

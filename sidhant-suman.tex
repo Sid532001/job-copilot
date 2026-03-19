@@ -1,0 +1,64 @@
+\documentclass{resume} % Use the custom resume.cls style
+
+\usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in]{geometry} % Document margins
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Sidhant Suman} 
+\address{+91-9939015230 \quad | \quad Bengaluru, India \quad | \quad \href{mailto:sidsum53@gmail.com}{sidsum53@gmail.com} \quad | \quad \href{https://linkedin.com/in/sidsant-suman-037b8718b/}{LinkedIn} \quad | \quad \href{https://leetcode.com/u/sidsum53/}{LeetCode}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+% SUMMARY
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Summary}
+    Backend Engineer specializing in \textbf{Distributed Systems} and \textbf{Platform Engineering}. Architected the core framework underpinning \textbf{250+ production services}, driving reliability and scale across the enterprise. Designed fault-tolerant workflows using \textbf{Temporal and Go}, and delivered automation tooling that slashed service onboarding time by \textbf{85\%}.
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% EXPERIENCE
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Experience}
+
+\textbf{HP Inc} \hfill July 2023 – Present \\
+\textit{Cloud Engineer 1} \hfill Bengaluru, India
+\begin{itemize}
+    \item \textbf{Architected a production-grade Temporal orchestration platform}, integrating a high-performance \textbf{Go-based core} with \textbf{Java services}. Engineered a fault-tolerant microservices ecosystem handling mission-critical workflows with \textbf{automatic retries and state recovery}.
+    \item \textbf{Owned the full infrastructure lifecycle} for the orchestration layer, designing \textbf{Docker} containerization strategies and \textbf{Kubernetes} scaling policies to bridge diverse tech stacks via robust CI/CD pipelines.
+    \item \textbf{Developed a Java Spring Boot starter library} adopted by \textbf{250+ microservices} across \textbf{20+ teams}, reducing onboarding from \textbf{2 weeks to 3 days (85\% faster)}. Included \textbf{feature flagging, logging, observability, and OAuth}, ensuring secure and consistent services.
+    \item \textbf{Engineered a Natural Language Print Orchestrator} using \textbf{Spring AI} and \textbf{IPP (Internet Printing Protocol)}, enabling users to execute complex jobs via text prompts. Implemented \textbf{LLM Function Calling} to deterministically map unstructured intent to type-safe Java methods, bypassing traditional OS driver dependencies.
+    \item \textbf{Developed a DevOps automation bot} integrating \textbf{Harbor, Trivy, SonarQube, Nexus, Splunk}. Built a \textbf{vulnerability auto-remediation pipeline} reducing patching from \textbf{8h to less than 1h/service} and delivering \textbf{1000+ fixes/quarter}.
+\end{itemize}
+
+\textbf{HP Inc} \hfill Feb 2023 – July 2023 \\
+\textit{Research and Development Intern} \hfill Bengaluru, India
+\begin{itemize}
+    \item \textbf{Enhanced reliability} with proactive observability using \textbf{Splunk APM}, reducing incident response time by \textbf{50\%}.  
+    \item \textbf{Automated dashboards and alerts} with Splunk APIs, reducing manual setup by \textbf{35\%} and improving operational visibility.  
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Education}
+    \textbf{Bachelor of Computer Science}, SRM University \hfill {2019 -- 2023} \\
+    \textbf{CGPA: 9.46/10.0} \\
+    Relevant Coursework: Data Structures \& Algorithms, System Design, DBMS, Operating Systems, OOP
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% SKILLS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Skills}
+    \textbf{Languages:} Java, Go (Golang), Python, SQL, Javascript\\
+    \textbf{Frameworks:} Spring Boot, Temporal, LangChain, Cookiecutter, MCP (Model Context Protocol) , Node.js \\
+    \textbf{Databases:} MongoDB, MySQL \\
+    \textbf{Cloud/DevOps:} AWS (EC2, S3, IAM, KMS, Secrets Manager, OpenSearch), Kubernetes, Docker, CI/CD, Harbor, SonarQube, Nexus \\
+    \textbf{Monitoring:} Splunk APM, Splunk, DataDog \\
+    \textbf{Tools:} Git, IntelliJ, VS Code, GitHub Copilot, Postman, RabbitMQ, MCP Servers
+\end{rSection}
+
+
+\end{document}

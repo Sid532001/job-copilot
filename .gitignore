@@ -1,0 +1,16 @@
+# Environment Variables (Keep API keys and passwords safe!)
+.env
+
+# Playwright Browser Data (Contains active session cookies and logins)
+chrome_user_data/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Temporary PDF Output
+tailored_resume.pdf
+
+# IDE folders
+.vscode/
+.idea/
